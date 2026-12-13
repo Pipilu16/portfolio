@@ -1,0 +1,43 @@
+# ===== 环境变量与密钥（最高优先级）=====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.cer
+
+# ===== 小程序 =====
+project.private.config.json
+miniprogram_npm/
+.wxcloudrun/
+
+# ===== 依赖与构建 =====
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ===== 日志与临时文件 =====
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== 数字人直播 / 图文生成的产物与凭据 =====
+# 如包含账号凭据、未授权素材，请加入忽略；成品图片可视需要保留
+credentials.json
+token.json
+cookies.json
